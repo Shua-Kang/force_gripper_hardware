@@ -1,0 +1,30 @@
+# Replace each placeholder with the verified flashing port.
+gripper:
+  fqbn: OpenRB-150:samd:OpenRB-150
+  baud: 1000000
+  firmware: firmware/control_gripper_width_force
+  by_path: /dev/serial/by-path/SET_GRIPPER
+flexitac_right:
+  side: right
+  fqbn: arduino:avr:nano
+  baud: 2000000
+  firmware: FlexiTac 32_16_fast.ino (see firmware/flexitac/README.md)
+  by_path: /dev/serial/by-path/SET_FLEXITAC_RIGHT
+flexitac_left:
+  side: left
+  fqbn: arduino:avr:nano:cpu=atmega328old
+  baud: 2000000
+  firmware: FlexiTac 32_16_fast.ino (see firmware/flexitac/README.md)
+  by_path: /dev/serial/by-path/SET_FLEXITAC_LEFT
+loadcell_right:
+  side: right
+  fqbn: arduino:avr:nano:cpu=atmega328old
+  baud: 115200
+  firmware: firmware/hx711_loadcell
+  by_path: /dev/serial/by-path/SET_LOADCELL_RIGHT
+loadcell_left:
+  side: left
+  fqbn: arduino:avr:uno
+  baud: 115200
+  firmware: firmware/hx711_loadcell
+  by_path: /dev/serial/by-path/SET_LOADCELL_LEFT

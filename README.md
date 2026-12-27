@@ -2,6 +2,8 @@
 
 [![Project Website](https://img.shields.io/badge/Website-force--gripper.github.io-blue)](https://force-gripper.github.io/)
 
+**New · [TFCL-Gripper](TFCL-Gripper/)** adds a load cell behind each TPU Fin Ray finger for closed-loop force control experiments. See the [STEP assembly](TFCL-Gripper/cad/TFCL-Gripper.step), [printing and assembly guide](TFCL-Gripper/BUILD.md) and [sensor code](TFCL-Gripper/code/).
+
 ![Force Gripper Overview](./imgs/gripper.png)
 
 ## Overview
