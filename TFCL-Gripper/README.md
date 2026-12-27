@@ -38,4 +38,6 @@ The script uses the original STEP at repository revision `16331e4` and the inclu
 
 Open the STEP locally in Autodesk Fusion to inspect both modules. The load cells, pads and fasteners are placement references. The beam model omits wires, potting, threads and detailed strain-gauge features. Check the supplier drawing before machining or ordering. No physical deformation or force data is implied by the renders.
 
-Hardware licence · [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) · [Sources and third-party notices](NOTICE.md)
+[CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt)
+
+We thank the [UMI-FT](https://umi-ft.github.io/) team for the Fin Ray fingertip design we adapted for TFCL-Gripper.
