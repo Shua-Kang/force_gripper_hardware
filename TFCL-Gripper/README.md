@@ -40,4 +40,6 @@ Open the STEP locally in Autodesk Fusion to inspect both modules. The load cells
 
 [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt)
 
-We thank the [UMI-FT](https://umi-ft.github.io/) team for the Fin Ray fingertip design we adapted for TFCL-Gripper.
+## Acknowledgments
+
+1. [UMI-FT](https://umi-ft.github.io/)
